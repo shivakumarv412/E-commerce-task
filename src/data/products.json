@@ -1,0 +1,195 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Bluetooth Headphones",
+    "price": 79.99,
+    "category": "Electronics",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 2,
+    "name": "Leather Jacket",
+    "price": 199.99,
+    "category": "Clothing",
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 3,
+    "name": "Smart Watch",
+    "price": 299.99,
+    "category": "Electronics",
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 4,
+    "name": "Running Shoes",
+    "price": 129.99,
+    "category": "Footwear",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 5,
+    "name": "Cotton T-Shirt",
+    "price": 29.99,
+    "category": "Clothing",
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 6,
+    "name": "Laptop Stand",
+    "price": 49.99,
+    "category": "Accessories",
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 7,
+    "name": "Coffee Maker",
+    "price": 89.99,
+    "category": "Home & Kitchen",
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1517668808823-d0ee4ff9e71e?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 8,
+    "name": "Wireless Mouse",
+    "price": 39.99,
+    "category": "Electronics",
+    "rating": 4.1,
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 9,
+    "name": "Backpack",
+    "price": 59.99,
+    "category": "Accessories",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 10,
+    "name": "Desk Chair",
+    "price": 249.99,
+    "category": "Furniture",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 11,
+    "name": "Sunglasses",
+    "price": 69.99,
+    "category": "Accessories",
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 12,
+    "name": "Dining Table",
+    "price": 599.99,
+    "category": "Furniture",
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1556910096-6f5e72db6803?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 13,
+    "name": "Yoga Mat",
+    "price": 34.99,
+    "category": "Sports",
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 14,
+    "name": "Bookshelf",
+    "price": 149.99,
+    "category": "Furniture",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 15,
+    "name": "Jeans",
+    "price": 79.99,
+    "category": "Clothing",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 16,
+    "name": "Blender",
+    "price": 119.99,
+    "category": "Home & Kitchen",
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1556910633-9d2c8c3e8c1b?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 17,
+    "name": "Dumbbells Set",
+    "price": 89.99,
+    "category": "Sports",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 18,
+    "name": "Wristwatch",
+    "price": 159.99,
+    "category": "Accessories",
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 19,
+    "name": "Sofa",
+    "price": 799.99,
+    "category": "Furniture",
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 20,
+    "name": "Tennis Racket",
+    "price": 99.99,
+    "category": "Sports",
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1622279457487015-3f9e3a2c343b?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 21,
+    "name": "Wireless Earbuds",
+    "price": 119.99,
+    "category": "Electronics",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 22,
+    "name": "Winter Coat",
+    "price": 179.99,
+    "category": "Clothing",
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 23,
+    "name": "Hiking Boots",
+    "price": 149.99,
+    "category": "Footwear",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1544966503-7cc5ac882d5e?w=500&h=500&fit=crop"
+  },
+  {
+    "id": 24,
+    "name": "Table Lamp",
+    "price": 54.99,
+    "category": "Home & Kitchen",
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500&h=500&fit=crop"
+  }
+]
+
