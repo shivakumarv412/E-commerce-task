@@ -11,30 +11,31 @@ interface ProductCardProps {
 export default function ProductCard({ product, isFavorite, onToggleFavorite }: ProductCardProps) {
   const [imageLoaded, setImageLoaded] = useState(false);
   const [imageError, setImageError] = useState(false);
+  const [shouldLoad, setShouldLoad] = useState(false);
   const imgRef = useRef<HTMLImageElement>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
 
   // Intersection Observer for lazy loading
   useEffect(() => {
-    const img = imgRef.current;
-    if (!img) return;
+    const container = containerRef.current;
+    if (!container) return;
 
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            const img = entry.target as HTMLImageElement;
-            if (img.dataset.src) {
-              img.src = img.dataset.src;
-              img.removeAttribute('data-src');
-            }
+            setShouldLoad(true);
             observer.disconnect();
           }
         });
       },
-      { rootMargin: '50px' }
+      { 
+        rootMargin: '100px', // Start loading 100px before entering viewport
+        threshold: 0.01
+      }
     );
 
-    observer.observe(img);
+    observer.observe(container);
 
     return () => {
       observer.disconnect();
@@ -80,7 +81,7 @@ export default function ProductCard({ product, isFavorite, onToggleFavorite }: P
           {isFavorite ? '❤️' : '🤍'}
         </button>
       </div>
-      <div className="product-image-container">
+      <div className="product-image-container" ref={containerRef}>
         {!imageLoaded && !imageError && (
           <div className="image-placeholder">
             <div className="spinner"></div>
@@ -91,15 +92,17 @@ export default function ProductCard({ product, isFavorite, onToggleFavorite }: P
             <span>Image not available</span>
           </div>
         ) : (
-          <img
-            ref={imgRef}
-            data-src={product.image}
-            alt={product.name}
-            className={`product-image ${imageLoaded ? 'loaded' : ''}`}
-            onLoad={handleImageLoad}
-            onError={handleImageError}
-            loading="lazy"
-          />
+          shouldLoad && (
+            <img
+              ref={imgRef}
+              src={product.image}
+              alt={product.name}
+              className={`product-image ${imageLoaded ? 'loaded' : ''}`}
+              onLoad={handleImageLoad}
+              onError={handleImageError}
+              loading="lazy"
+            />
+          )
         )}
       </div>
       <div className="product-info">
