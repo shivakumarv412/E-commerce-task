@@ -11,5 +11,5 @@ export type SortOption = 'price-asc' | 'price-desc' | 'rating-desc' | 'none';
 
 export interface FilterState {
   category: string;
-  minRating: number;
+  minRating: number | string;
 }

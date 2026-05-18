@@ -7,8 +7,8 @@ export function filterProducts(products: Product[], filters: FilterState): Produ
     filtered = filtered.filter((product) => product.category === filters.category);
   }
 
-  if (filters.minRating > 0) {
-    filtered = filtered.filter((product) => product.rating >= filters.minRating);
+  if (Number(filters.minRating) > 0) {
+    filtered = filtered.filter((product) => product.rating >= Number(filters.minRating));
   }
 
   return filtered;

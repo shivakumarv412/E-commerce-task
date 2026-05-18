@@ -15,7 +15,6 @@ export default function ProductCard({ product, isFavorite, onToggleFavorite }: P
   const imgRef = useRef<HTMLImageElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
 
-  // Intersection Observer for lazy loading
   useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
@@ -30,7 +29,7 @@ export default function ProductCard({ product, isFavorite, onToggleFavorite }: P
         });
       },
       { 
-        rootMargin: '100px', // Start loading 100px before entering viewport
+        rootMargin: '100px',
         threshold: 0.01
       }
     );

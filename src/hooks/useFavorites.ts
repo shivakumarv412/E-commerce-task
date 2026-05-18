@@ -1,11 +1,11 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 
 const STORAGE_KEY = 'ecommerce-favorites';
 
 export function useFavorites() {
   const [favorites, setFavorites] = useState<Set<number>>(new Set());
+  const intialRender = useRef(true)
 
-  // Load favorites from localStorage on mount
   useEffect(() => {
     try {
       const stored = localStorage.getItem(STORAGE_KEY);
@@ -18,10 +18,13 @@ export function useFavorites() {
     }
   }, []);
 
-  // Save favorites to localStorage whenever it changes
   useEffect(() => {
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(favorites)));
+      if(!intialRender.current) {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(favorites)));
+      } else{
+        intialRender.current = false
+      }
     } catch (error) {
       console.error('Failed to save favorites to localStorage:', error);
     }

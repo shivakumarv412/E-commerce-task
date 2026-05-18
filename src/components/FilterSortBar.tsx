@@ -27,12 +27,14 @@ export default function FilterSortBar({
   };
 
   const getFilteredCount = () => {
+    console.log('filterState', filterState);
+    
     let filtered = products;
     if (filterState.category) {
       filtered = filtered.filter((p) => p.category === filterState.category);
     }
-    if (filterState.minRating > 0) {
-      filtered = filtered.filter((p) => p.rating >= filterState.minRating);
+    if (Number(filterState.minRating) > 0) {
+      filtered = filtered.filter((p) => p.rating >= Number(filterState.minRating));
     }
     return filtered.length;
   };
@@ -59,16 +61,7 @@ export default function FilterSortBar({
 
         <div className="filter-section">
           <label htmlFor="rating-filter">Min Rating:</label>
-          <select
-            id="rating-filter"
-            value={filterState.minRating}
-            onChange={(e) => handleRatingChange(Number(e.target.value))}
-            className="filter-select"
-          >
-            <option value="0">All Ratings</option>
-            <option value="4">4+ Stars</option>
-            <option value="4.5">4.5+ Stars</option>
-          </select>
+          <input  value={filterState.minRating} onChange={(e) => handleRatingChange(Number(e.target.value))}/>
         </div>
 
         <div className="sort-section">

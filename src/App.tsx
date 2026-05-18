@@ -13,7 +13,7 @@ function App() {
 
   const [filterState, setFilterState] = useState<FilterState>({
     category: '',
-    minRating: 0,
+    minRating: '',
   });
   const [sortOption, setSortOption] = useState<SortOption>('none');
   const [currentPage, setCurrentPage] = useState(1);
@@ -24,12 +24,11 @@ function App() {
     [products, filterState, sortOption]
   );
 
-  const totalPages = Math.ceil(filteredAndSortedProducts.length / itemsPerPage);
+  const totalPages = Number((filteredAndSortedProducts.length / itemsPerPage).toFixed())
   const startIndex = (currentPage - 1) * itemsPerPage;
   const endIndex = startIndex + itemsPerPage;
   const paginatedProducts = filteredAndSortedProducts.slice(startIndex, endIndex);
 
-  // Reset to page 1 when filters or sort change
   useEffect(() => {
     setCurrentPage(1);
   }, [filterState, sortOption]);
@@ -42,7 +41,7 @@ function App() {
   return (
     <div className="app">
       <header className="app-header">
-        <h1>🛍️ E-Commerce Store</h1>
+        <h1>E-Commerce Store</h1>
         <p>Discover amazing products</p>
       </header>
 
@@ -60,7 +59,7 @@ function App() {
             <p>No products found matching your criteria.</p>
             <button
               onClick={() => {
-                setFilterState({ category: '', minRating: 0 });
+                setFilterState({ category: '', minRating: '' });
                 setSortOption('none');
               }}
               className="clear-filters-btn"
